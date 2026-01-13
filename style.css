@@ -1,0 +1,15 @@
+h3{
+    color: turquoise;
+}
+h4{
+    color: darkcyan;
+}
+#a{
+    color: lightcoral;
+}
+.b{
+    color: darkgreen;
+}
+*{
+    background-color: beige;
+}
